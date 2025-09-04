@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int mains() {
-    printf("Hello, World!\n");
+int main(int argc, char *argv[]){
+    printf("HelloW0rld.c\n");
     return 0;
 }
